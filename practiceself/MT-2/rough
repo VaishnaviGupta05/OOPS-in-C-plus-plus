@@ -1,0 +1,29 @@
+// operator overloading \we use the user- defined data types.
+//syntax: return_type operator symbol(parameter)
+binary operator 
+class Complex{
+    int real, img;
+    public:
+    complex (int r = 0 , int i = 0){
+        real = r;
+        imag = i;
+    }
+    complex opertor+(complex.obj){
+    complex temp;
+    temp.real = real+obj.real;
+    temp.img = img+obj.img;
+    return temp;
+}
+void dispaly(){
+    cout<< real <<+ <<img <<"i"<<endl;
+}
+int main(){
+    complex c1(5,4);
+    complex c2(7,9);
+    complex c3 = c1+c2;
+    cout<<:1st n<<endl;
+     c.display();
+}
+bool operator>(student s);
+number operator+(number obj);
+friend number opertor+(number a, number b)
