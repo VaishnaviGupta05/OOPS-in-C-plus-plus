@@ -15,7 +15,7 @@ class Derived : private Base{
     void mul();
     void display();
 };
-void Base::get_ab(){
+void Base::get_ab(){ 
    a = 5;
     b = 10;
 
