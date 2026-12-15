@@ -30,3 +30,4 @@ int main() {
 
     return 0;
 }
+// multi level inheritance will be coming in exam { multiple interitance} 
