@@ -17,5 +17,6 @@ int main() {
     B obj;
     obj.f1();
     obj.f2(4);
+    obj.f2();
     return 0;
 }
