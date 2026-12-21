@@ -23,3 +23,5 @@ int main() {
 
     return 0;
 }
+
+// supoose if obj is var so it will the part of obj so if class varia then the size is 
