@@ -17,6 +17,6 @@ int main() {
     B obj;
     obj.f1();
     obj.f2(4);
-    obj.f2();
+   // obj.f2(); // error coming becuase If a function requires one parameter without a default value, you must pass one argument when calling it.
     return 0;
 }
