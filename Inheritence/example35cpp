@@ -1,0 +1,32 @@
+#include<iostream>
+using namespace std;
+class A {
+public:
+    virtual void display() {
+        cout << "Display function of class A" << endl;
+    }
+    void show() {
+        cout << "Show function of class A" << endl;
+    }
+};
+class B : public A {
+public:
+    void display() override {
+        cout << "Display function of class B" << endl;
+    }
+    void show() {
+        cout << "Show function of class B" << endl;
+    }
+};
+int main() {
+    A a1;
+    B B1;
+    A *P;
+    P = &a1;
+    P->display();
+    P->show();
+    P = &B1;
+    P->display();
+    P->show();
+    return 0;
+}
